@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TMe 3.0 — Démonstration</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="fox" viewBox="0 0 100 100"><path fill="#f26b1d" d="M10 15 34 37 66 37 90 15 84 61 50 91 16 61Z"/><path fill="#fff4ea" d="m28 60 22 12 22-12-22 26Z"/><circle cx="35" cy="55" r="5" fill="#111"/><circle cx="65" cy="55" r="5" fill="#111"/><circle cx="50" cy="82" r="4" fill="#111"/></symbol>
+  </svg>
+  <div class="shell">
+    <aside>
+      <div class="brand"><div class="brand-icon"><svg><use href="#fox"/></svg></div><div><strong>tme<span>.</span></strong><small>TEAM MANAGER ESPORT</small></div></div>
+      <p class="label">Espace de travail</p>
+      <nav aria-label="Navigation principale">
+        <button class="active" data-page="overview"><span>▦</span> Vue d’ensemble</button>
+        <button data-page="roster"><span>♙</span> Joueurs</button>
+        <button data-page="coaching"><span>◎</span> Coaching</button>
+        <button data-page="rewards"><span>◇</span> Récompenses</button>
+      </nav>
+      <div class="side-note">TMe 3.0 <b>Démo</b></div>
+    </aside>
+    <main>
+      <header><div>Team Manager <span>/</span> <strong id="crumb">Vue d’ensemble</strong></div><div class="badge">Données fictives</div></header>
+      <section id="content" aria-live="polite"></section>
+    </main>
+  </div>
+</body>
+</html>
