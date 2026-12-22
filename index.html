@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>TMe 3.0 — Démonstration</title>
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="extras.css">
   <script defer src="app.js"></script>
 </head>
 <body>
@@ -17,14 +18,19 @@
       <p class="label">Espace de travail</p>
       <nav aria-label="Navigation principale">
         <button class="active" data-page="overview"><span>▦</span> Vue d’ensemble</button>
+        <button data-page="stats"><span>▥</span> Statistiques</button>
         <button data-page="roster"><span>♙</span> Joueurs</button>
+        <button data-page="pool"><span>▤</span> Pools</button>
+        <button data-page="planning"><span>▦</span> Planning</button>
         <button data-page="coaching"><span>◎</span> Coaching</button>
+        <button data-page="draft"><span>⚔</span> Draft et overlay</button>
         <button data-page="rewards"><span>◇</span> Récompenses</button>
+        <button data-page="team"><span>♧</span> Mon espace</button>
       </nav>
       <div class="side-note">TMe 3.0 <b>Démo</b></div>
     </aside>
     <main>
-      <header><div>Team Manager <span>/</span> <strong id="crumb">Vue d’ensemble</strong></div><div class="badge">Données fictives</div></header>
+      <header><div>Team Manager <span>/</span> <strong id="crumb">Vue d’ensemble</strong></div><div class="header-actions"><select id="space" aria-label="Choisir un espace de démonstration"><option value="team">Équipe fictive</option><option value="solo">Joueur solo</option></select><div class="badge">Données fictives</div></div></header>
       <section id="content" aria-live="polite"></section>
     </main>
   </div>
