@@ -3,9 +3,9 @@
   "releases": [
     {
       "id": "tme",
-      "version": "3.0.0-alpha.14",
-      "packageUrl": "packages/tme/3.0.0-alpha.14/application.exe",
-      "notes": "Détection expérimentale de la draft visible",
+      "version": "3.0.0-alpha.15",
+      "packageUrl": "packages/tme/3.0.0-alpha.15/application.exe",
+      "notes": "Profils locaux et application expérimentale des runes",
       "publishedAt": 1797960122
     }
   ]

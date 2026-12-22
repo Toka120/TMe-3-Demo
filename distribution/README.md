@@ -10,7 +10,7 @@
 
 Le catalogue public est configuré par défaut. Les anciennes versions installées restent disponibles dans les détails de l’application.
 
-La version actuelle de TMe est 3.0.0-alpha.14. La détection de draft reste expérimentale. Kiting et Listen ne sont pas encore distribués sur ce canal.
+La version actuelle de TMe est 3.0.0-alpha.15. La détection de draft et l’application des runes restent expérimentales. Les rangs sont issus des profils locaux importés. Kiting et Listen ne sont pas encore distribués sur ce canal.
 
 ## Pour l’éditeur
 
